@@ -1,0 +1,85 @@
+{
+    "piece": [{
+            "name": "Dog",
+            "team": 0,
+            "pos": "(6,4)"
+        },
+        {
+            "name": "Cat",
+            "team": 0,
+            "pos": "(6,2)"
+        },
+        {
+            "name": "Panther",
+            "team": 0,
+            "pos": "(7,1)"
+        },
+        {
+            "name": "Wolf",
+            "team": 0,
+            "pos": "(7,5)"
+        },
+        {
+            "name": "Elephant",
+            "team": 0,
+            "pos": "(6,6)"
+        },
+        {
+            "name": "Dog",
+            "team": 1,
+            "pos": "(2,2)"
+        },
+        {
+            "name": "Cat",
+            "team": 1,
+            "pos": "(2,4)"
+        },
+        {
+            "name": "Panther",
+            "team": 1,
+            "pos": "(1,5)"
+        },
+        {
+            "name": "Wolf",
+            "team": 1,
+            "pos": "(1,1)"
+        },
+        {
+            "name": "Elephant",
+            "team": 1,
+            "pos": "(2,0)"
+        }
+    ],
+    "lion_tiger": [{
+            "name": "Lion",
+            "team": 0,
+            "pos": "(8,6)"
+        },
+        {
+            "name": "Tiger",
+            "team": 0,
+            "pos": "(8,0)"
+        },
+        {
+            "name": "Lion",
+            "team": 1,
+            "pos": "(0,0)"
+        },
+        {
+            "name": "Tiger",
+            "team": 1,
+            "pos": "(0,6)"
+        }
+    ],
+    "mouse": [{
+            "name": "Mouse",
+            "team": 0,
+            "pos": "(6,0)"
+        },
+        {
+            "name": "Mouse",
+            "team": 1,
+            "pos": "(2,6)"
+        }
+    ]
+}
